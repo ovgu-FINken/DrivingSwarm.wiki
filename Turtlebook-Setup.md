@@ -30,3 +30,34 @@ export ROS_HOSTNAME=<hostname>.local
 ```
 13. Save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
 14. Reload .bashrc: `source ~/.bashrc`
+
+## Setup Network Interface
+
+The goal is to enable DHCP on every external network interface, so that we can connect to the turtlebots without the need for a dedicated router.
+
+1. Disable predictable network interface names:
+   - open `/etc/default/grub` using `sudo nano /etc/default/grub`
+   - add `net.ifnames=0` to the end of the line starting with `GRUB_CMDLINE_LINUX_DEFAULT`. **Make sure to add this argument inside the quotes**
+   - save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
+   - Update grub using `sudo update-grub`
+   - reboot
+2. Configure `eth1` to be able to serve DHCP
+   - open `/etc/network/interfaces` using `sudo nano /etc/network/interfaces`
+   - paste the following content at the end of the file:
+
+      ```
+      iface eth1 inet static
+          address 10.0.0.1/24
+          gateway 10.0.0.1
+      ```
+   - save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
+3. Configure DHCP on the interface `eth1`
+   - execute `sudo apt install -y dnsmasq`, **There might be some errors during installation, ignore them for now**
+   - open `/etc/dnsmasq.conf` using `sudo nano /etc/dnsmasq.conf`
+   - scroll to the end of the file and add the following content:
+      ```
+      port=0
+      interface=eth1
+      dhcp-range=10.0.0.10,10.0.0.200,2m
+      ```
+4. Restart the network manager using `sudo /etc/init.d/networking restart`
