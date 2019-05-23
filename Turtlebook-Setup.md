@@ -61,3 +61,20 @@ The goal is to enable DHCP on every external network interface, so that we can c
       dhcp-range=10.0.0.10,10.0.0.200,2m
       ```
 4. Restart the network manager using `sudo /etc/init.d/networking restart`
+
+## Second try on network setup
+
+1. `sudo apt-get install isc-dhcp-server`
+2. `nano /etc/default/isc-dhcp-server` add `eth1` at `INTERFACESv4=""`
+3. `sudo mv /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.old`
+4. `sudo nano /etc/dhcp/dhcpd.conf` paste 
+```
+authoritative;
+
+subnet 10.0.0.0 netmask 255.255.255.0 {
+        range 10.0.0.2 10.0.0.254;
+        interface eth1;
+        default-lease-time 1;
+}
+```
+5. `sudo /etc/init.d/isc-dhcp-server start`
