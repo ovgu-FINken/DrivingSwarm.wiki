@@ -31,7 +31,7 @@ export ROS_HOSTNAME=<hostname>.local
 13. Save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
 14. Reload .bashrc: `source ~/.bashrc`
 
-## Setup Network Interface
+## Does not work yet: Setup Network Interface
 
 The goal is to enable DHCP on every external network interface, so that we can connect to the turtlebots without the need for a dedicated router.
 
