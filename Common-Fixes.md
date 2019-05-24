@@ -1,4 +1,5 @@
 - Several problems (No transforms etc.) - Time / hostnames not correct
   - `timedatectl set-ntp off`
   - `timedatectl set-ntp on`
-  - Check for hostnames with `hostname` - If not correct, change in `/etc/hostname /etc/hosts`
+  - Check for hostnames with `hostname` - If not correct / different on multiple devices, change in .bashrc
+  - `ROS_HOSTNAME=<hostname>.local` and `ROS_MASTER_URI=http://<hostname>.local:11311`
