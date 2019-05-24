@@ -7,3 +7,6 @@
 ## Introduction
 - [Conventions](conventions)
 ## base_behaviour
+
+## Miscellanious
+- [Common Fixes](common-fixes)
