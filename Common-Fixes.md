@@ -1,0 +1,4 @@
+- Several problems (No transforms etc.) - Time / hostnames not correct
+  - `timedatectl set-ntp off`
+  - `timedatectl set-ntp on`
+  - Check for hostnames with `hostname` - If not correct, change in `/etc/hostname /etc/hosts`
