@@ -25,8 +25,8 @@ We are using ros melodic, since its the recommended version for usage with Ubunt
 11. Add the environment variables to the .bashrc: `nano ~/.bashrc`
 12. Add the following lines, replacing <hostname> with the name of the machine (specified during setup): 
 ```
-export ROS_MASTER_URI=http://<hostname>.local:11311
-export ROS_HOSTNAME=<hostname>.local
+export ROS_MASTER_URI=http://<hostname>:11311
+export ROS_HOSTNAME=<hostname>
 ```
 13. Save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
 14. Reload .bashrc: `source ~/.bashrc`
