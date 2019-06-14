@@ -1,5 +1,7 @@
-- Several problems (No transforms etc.) - Time / hostnames not correct
+- Several problems (No transforms, clockscew etc.) - Time / hostnames not correct
   - `timedatectl set-ntp off`
   - `timedatectl set-ntp on`
   - Check for hostnames with `hostname` - If not correct / different on multiple devices, change in .bashrc
   - `ROS_HOSTNAME=<hostname>.local` and `ROS_MASTER_URI=http://<hostname>.local:11311`
+- Packages not found (bei catkin_make etc.)
+  - Nachprüfen, ob alle Pakete installiert sind [s. hier](turtlebook-setup)
