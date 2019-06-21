@@ -5,3 +5,5 @@
   - `ROS_HOSTNAME=<hostname>.local` and `ROS_MASTER_URI=http://<hostname>.local:11311`
 - Packages not found (bei catkin_make etc.)
   - Nachprüfen, ob alle Pakete installiert sind [s. hier](turtlebook-setup)
+- Catkin_make stürzt ab
+  - Sicherstellen, dass devel und build gelöscht wurden
