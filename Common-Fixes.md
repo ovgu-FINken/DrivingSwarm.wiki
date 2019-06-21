@@ -7,3 +7,4 @@
   - Nachprüfen, ob alle Pakete installiert sind [s. hier](turtlebook-setup)
 - Catkin_make stürzt ab
   - Sicherstellen, dass devel und build gelöscht wurden
+  - distcc einrichten
