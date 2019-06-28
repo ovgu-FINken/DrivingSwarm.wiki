@@ -8,3 +8,4 @@
 - Catkin_make stürzt ab
   - Sicherstellen, dass devel und build gelöscht wurden
   - distcc einrichten
+     - für distcc muss `DISTCC_DIR` gesetzt sein, dann geht es
