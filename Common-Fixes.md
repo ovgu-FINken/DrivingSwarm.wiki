@@ -9,3 +9,5 @@
   - Sicherstellen, dass devel und build gelöscht wurden
   - distcc einrichten
      - für distcc muss `DISTCC_DIR` gesetzt sein, dann geht es
+- Bei `apt update` gibt es Probleme mit den ros-Paketen
+  - ros-Paketquellen erneut hinzufügen
