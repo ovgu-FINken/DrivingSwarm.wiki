@@ -4,11 +4,13 @@
   - Or - for ease of use : `sudo timedatectl set-ntp off && sudo timedatectl set-ntp on`
   - Check for hostnames with `hostname` - If not correct / different on multiple devices, change in .bashrc
   - `ROS_HOSTNAME=<hostname>.local` and `ROS_MASTER_URI=http://<hostname>.local:11311`
-- Packages not found (bei catkin_make etc.)
-  - Nachprüfen, ob alle Pakete installiert sind [s. hier](turtlebook-setup)
-- Catkin_make stürzt ab
-  - Sicherstellen, dass devel und build gelöscht wurden
-  - distcc einrichten
-     - für distcc muss `DISTCC_DIR` gesetzt sein, dann geht es
-- Bei `apt update` gibt es Probleme mit den ros-Paketen
-  - ros-Paketquellen erneut hinzufügen
+- Packages not found (catkin build etc.)
+  - check if all packages are installed [cf. here](turtlebook-setup)
+- catkin build / cdistcc -errors / not working
+  - make sure devel and build are deleted (`catkin clean`)
+  - distcc-errors
+     - distcc needs `DISTCC_DIR` in .bashrc
+     - IP of server needs to be set at `LISTENER` in `/etc/default/distcc`
+     - `sudo tail --follow /var/log/distccd.log` to see if jobs arrive on turtlebook
+- Problems with ros-packages with `apt update`
+  - re-add ros-package-sources 
