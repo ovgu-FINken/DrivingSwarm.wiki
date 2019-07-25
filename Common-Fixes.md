@@ -1,7 +1,9 @@
-- Several problems (No transforms, clockscew etc.) - Time / hostnames not correct
+- Several problems (No transforms, clockscew etc.) - Time not correct
   - `timedatectl set-ntp off`
   - `timedatectl set-ntp on`
-  - Or - for ease of use : `sudo timedatectl set-ntp off && sudo timedatectl set-ntp on`
+  - Or - for ease of use : `sudo timedatectl set-ntp off && sudo timedatectl set-ntp on`  
+  - Or use `tfix` as an alias for both
+- Further several problems: hostnames not correct
   - Check for hostnames with `hostname` - If not correct / different on multiple devices, change in .bashrc
   - `ROS_HOSTNAME=<hostname>.local` and `ROS_MASTER_URI=http://<hostname>.local:11311`
 - Packages not found (catkin build etc.)
