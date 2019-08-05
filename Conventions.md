@@ -1,7 +1,10 @@
 # Coding
+## Code-Style
 - Use snake_case for python variables and functions
 - Use CapWord for class names
 - Use 4 spaces for indentation
+## Misc
+- Use [yaml](https://en.wikipedia.org/wiki/YAML) for config-files, storage etc.
 
 # Packages
 ## General
