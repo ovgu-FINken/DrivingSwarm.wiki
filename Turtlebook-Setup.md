@@ -7,6 +7,7 @@
 5. After install reboot, when rebooting press <kbd>Esc</kbd> to enter grub2, press <kbd>e</kbd>, add `nouveau.modeset=0` at end of 'linux' line and press <kbd>Strg</kbd> + <kbd>X</kbd>
 6. Open terminal, enter `sudo apt update && sudo apt upgrade -y`
 7. Reboot recommended. You should be able to add wifi-connections now.
+8. Disable suspend on closing lid (in gnome-tweak-tools)
 
 ## Install ros-stuff
 
@@ -33,3 +34,5 @@ source ~/DrivingSwarm/devel/setup.bash
 ```
 13. Save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
 14. Reload .bashrc: `source ~/.bashrc`
+
+## Setup distcc
