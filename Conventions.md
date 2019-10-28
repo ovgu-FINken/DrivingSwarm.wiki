@@ -5,6 +5,7 @@
 - Use 4 spaces for indentation
 ## Misc
 - Use [yaml](https://en.wikipedia.org/wiki/YAML) for config-files, storage etc.
+- In `launch` files that are for single robots the argument `robot_name` should be used to set the robot specific params/prefixes
 
 # Packages
 ## General
