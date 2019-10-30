@@ -29,7 +29,7 @@ We are using ros melodic, since its the recommended version for usage with Ubunt
 export ROS_MASTER_URI=http://<hostname>:11311
 export ROS_HOSTNAME=<hostname>
 export TURTLEBOT3_MODEL=burger
-source/opt/ros/melodic/setup.bash
+source /opt/ros/melodic/setup.bash
 source ~/DrivingSwarm/devel/setup.bash
 ```
 13. Save using <kbd>CTRL</kbd>+<kbd>O</kbd>, <kbd>CTRL</kbd>+<kbd>X</kbd>
