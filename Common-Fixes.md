@@ -2,7 +2,7 @@
 - [Time incorrect](#time-incorrect)
 - [Hostname incorrect](#hostname-incorrect)
 - [Package <x> not found](#package-not-found)
-- [catkin build / cdistcc](#build-errors)
+- [Build errors](#build-errors)
 - [ros-package problems with apt update](#apt-update)
 
 # Turtlebot
