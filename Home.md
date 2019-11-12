@@ -14,12 +14,9 @@
 ## Tools
 - [teleop for Multimaster](teleop_mm)
 
-## Error handling
-
 ## Miscellanious
-- [Common Fixes](common-fixes)
+- [Common Errors](common-errors)
 - [Useful Links](useful-links)
-- [teleop_mm](teleop_mm)
 
 # Write a new wiki-entry
 TODO
