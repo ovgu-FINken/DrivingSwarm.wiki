@@ -1,9 +1,9 @@
 # Script for flashing the SD-card
-
-See the turtlewriter repository.
+turtlewriter repositories' README.md
 
 # Manually
 
+## Manual 
 TODO
 
 - Copy .bashrc from turtlewriter
