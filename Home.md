@@ -12,7 +12,7 @@
 - [base_behaviour](base_behaviour)
 
 ## Tools
-- [teleop for Multimaster](teleop_mm)
+- [teleop for Multimaster](core#teleop_mm)
 
 ## Miscellanious
 - [Common Errors](common-errors)
