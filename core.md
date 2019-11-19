@@ -5,7 +5,7 @@ This package is used to control basic features of the multi-master setup. It add
 To add a new module to the automatic startup, just edit the launchfile for the turtlebook respectively turtlebot (located at `DrivingSwarm/src/core/launch/`) to include other launchfiles or the like.
 After the file has been changed, it has to be reinstalled like shown in [multimaster-setup](multimaster-setup)
 ### teleop-mm
-We had to adapt the original teleop-launchfile to work with our multi-master setup. The adapted launchfile can be found at `DrivingSwarm/src/core/launch/teleop_mm.launch`. If no further arguments are supplied, the launchfile defaults to the namespace of the device it is run on. Optionally the argument `namespace` can be supplied e.g. like `namespace:=turtlebot2` resulting in teleop being launched in the given namespace, so that the turtlebot with the respective namespace can be controlled.
+We had to adapt the original teleop-launchfile to work with our multi-master setup. The adapted launchfile can be found at `DrivingSwarm/src/core/launch/teleop_mm.launch`.It can be executed via `roslaunch core teleop_mm.launch`. If no further arguments are supplied, the launchfile defaults to the namespace of the device it is run on. Optionally the argument `namespace` can be supplied e.g. like `namespace:=turtlebot2` resulting in teleop being launched in the given namespace, so that the turtlebot with the respective namespace can be controlled.
 # Possible Errors
 ### robot-upstart
 If some error appeared during startup of any of the modules specified in `(turtlebook|turtlebot)_bootup.launch`, those can probably be traced back using `sudo systemctl status core` and `sudo journalctl -u core` respectively `sudo journalctl -fu core` for following the output.
