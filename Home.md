@@ -18,5 +18,12 @@
 - [Common Errors](common-errors)
 - [Useful Links](useful-links)
 
-# Write a new wiki-entry
-TODO
+# Write a new wiki-entry for a package
+The base-structure of a new wiki-entry for a package consists of the following sections
+1. Purpose <br />
+    Should give a brief overview of what the package does and how it is build. Give any information that can be useful to understand, how the package works.
+2. Usage <br />
+    Describe, how your package is used. If there are multiple use-cases, describe all of them in different subsections.
+Describe how to launch your package, give examples and describe the general usage of your module. Describe in detail, what your module does, how it does it, what topics it publishes or subscribes to, how the topics should be/are formed and the like.
+3. Possible Errors <br />
+    Describe, which errors can possibly occur during usage of your module. Split this section into the same subsections as in Usage. Give possible fixes to these problems and - if possible - link further information on how to deal with the error.
