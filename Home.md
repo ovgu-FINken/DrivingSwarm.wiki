@@ -28,4 +28,4 @@ Describe how to launch your package, give examples and describe the general usag
 3. **Possible Errors** <br />
     Describe, which errors can possibly occur during usage of your module. Split this section into the same subsections as in Usage. Give possible fixes to these problems and - if possible - link further information on how to deal with the error.
 
-Also if your package contains any tool that can directly be used by the user, please provide a reference to the section where its usage is described and put that reference into the [Tools-Subsection](#Tools)
+Also if your package contains any tool that can directly be used by the user, please provide a reference to the section where its usage is described and put that reference into the [Tools-Subsection](#tools)
