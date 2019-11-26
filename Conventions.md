@@ -8,6 +8,8 @@
 - In `launch` files that are for single robots the argument `robot_name` should be used to set the robot specific params/prefixes
 
 # Packages
+## Topics
+- Should be published in the namespace of the robot, so e.g.`turtlebot3/$Topicname`
 ## General
 - Naming in snake_case
 - Set Sebastian Mai + yourself as maintainer
