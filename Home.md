@@ -27,3 +27,5 @@ The base-structure of a new wiki-entry for a package consists of the following s
 Describe how to launch your package, give examples and describe the general usage of your module. Describe in detail, what your module does, how it does it, what topics it publishes or subscribes to, how the topics should be/are formed and the like.
 3. **Possible Errors** <br />
     Describe, which errors can possibly occur during usage of your module. Split this section into the same subsections as in Usage. Give possible fixes to these problems and - if possible - link further information on how to deal with the error.
+
+Also if your package contains any tool that can directly be used by the user, please provide a reference to the section where its usage is described and put that reference into the [Tools-Subsection](#Tools)
