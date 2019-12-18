@@ -1,2 +1,2 @@
 # Motivation
-WIP @treegeist
+WIP [treegeist](@treegeist)
