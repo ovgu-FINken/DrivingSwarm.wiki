@@ -6,6 +6,7 @@
 - [Multi-Master-Setup](multimaster-setup)
 ## Introduction
 - [Conventions](conventions)
+- [BehaviourAPI](behaviourapi)
 
 ## Packages
 - [core](core)
