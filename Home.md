@@ -4,6 +4,7 @@
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
 - [Multi-Master-Setup](multimaster-setup)
+
 ## Introduction
 - [Conventions](conventions)
 - [BehaviourAPI](behaviourapi)
@@ -15,7 +16,10 @@
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
 
-## Miscellanious
+## Research
+- [Comparison of SLAM-algorithms](comparison-slam-algorithms)
+
+## Miscellaneous
 - [Common Errors](common-errors)
 - [Useful Links](useful-links)
 
