@@ -1,11 +1,7 @@
 # Script for flashing the SD-card
-turtlewriter repositories' README.md
+[turtlewriter](https://github.com/m4lik/turtlewriter) for creating sd-card images
 
 # Manually
-
-## Manual 
-TODO
-
 - Copy .bashrc from turtlewriter
 - Clone this repositories' master
-- TODO `cdistcc` or `catkin build`
+- Setup `distcc` etc.
