@@ -4,6 +4,7 @@
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
 - [Multi-Master-Setup](multimaster-setup)
+- [SD-cards](sd-cards)
 
 ## Introduction
 - [Conventions](conventions)
