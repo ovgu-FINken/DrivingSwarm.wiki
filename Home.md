@@ -1,10 +1,10 @@
 # Welcome
-**NOTE:** Use the table in [here](sd-cards) for managing ownership of SD-cards.
+**NOTE:** Use the table in [here](sd-cards) for managing ownership of SD-cards / turtlebot-numbers!
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
 - [Multi-Master-Setup](multimaster-setup)
-- [SD-cards](sd-cards)
+- [SD-cards / numbers](sd-cards)
 
 ## Introduction
 - [Conventions](conventions)
