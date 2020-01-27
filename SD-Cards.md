@@ -1,3 +1,5 @@
+Please enter your (team leader's) name here, if your team uses specific SD-cards.
+
 | Owner | Number |
 |-------|--------|
 |       | 1      |
