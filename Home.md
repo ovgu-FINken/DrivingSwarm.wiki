@@ -1,5 +1,5 @@
 # Welcome
-
+**NOTE:** Use the table in [here](sd-cards) for managing ownership of SD-cards.
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
