@@ -13,6 +13,7 @@
 ## Packages
 - [core](core)
 - [base_behaviour (WIP)](base_behaviour)
+- [Camera Tracking / whycon](camera-tracking)
 
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
