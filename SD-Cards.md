@@ -1,4 +1,4 @@
-Please enter your (team leader's) name here, if your team uses specific SD-cards.
+Please enter your team (leader's) name here for managing which SD-cards are in use.
 
 | Owner | Number |
 |-------|--------|
