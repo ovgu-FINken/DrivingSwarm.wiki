@@ -8,6 +8,8 @@
 ## After first-run script is done (use `htop` to check)
 - `reboot`
 - `catkin build` in `~/DrivingSwarm/`
+  - Install additional needed packages with `apt`
+  - Check whether distcc is used or not (cf. [common-fixes](common-errors#build-errors))
 - Install robot upstart as shown in [Multimaster Setup](multimaster-setup)
 - **IMPORTANT**: As of now (2020.01.28) you have to edit `.bashrc` and edit `ROS_HOSTNAME` to the ip-adress / network-hostname
 
