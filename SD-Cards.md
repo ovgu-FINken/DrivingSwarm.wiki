@@ -14,3 +14,4 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 | Basti | 10     |
 | Alex | 11 |
 |      | 12 |
+|Camera Whycon|13|
