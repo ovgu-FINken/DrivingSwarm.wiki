@@ -11,7 +11,7 @@
   - Install additional needed packages with `apt`
   - Check whether distcc is used or not (cf. [common-fixes](common-errors#build-errors))
 - Install robot upstart as shown in [Multimaster Setup](multimaster-setup)
-- **IMPORTANT**: As of now (2020.01.28) you have to edit `.bashrc` and edit `ROS_HOSTNAME` to the ip-adress / network-hostname
+- **IMPORTANT**: As of now (2020.01.28) you have to edit `.bashrc` and edit `ROS_HOSTNAME` and `ROS_MASTER_URI` to the ip-adress / network-hostname
 
 # Manually
 - Setup ubuntu-server-image for Raspberry Pi 3b+
