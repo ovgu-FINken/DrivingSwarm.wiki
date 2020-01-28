@@ -7,6 +7,10 @@
 
 ## After first-run script is done (use `htop` to check)
 - `reboot`
+- (2020.01.28) Script does not install `ros-melodic-hls-lfcd-lds-driver`
+  - Use `sudo apt install` for installing
+  - Afterwards do `sudo chmod a+rw /dev/ttyACM0`
+  - `reboot`
 - `catkin build` in `~/DrivingSwarm/`
   - Install additional needed packages with `apt`
   - Check whether distcc is used or not (cf. [common-fixes](common-errors#build-errors))
