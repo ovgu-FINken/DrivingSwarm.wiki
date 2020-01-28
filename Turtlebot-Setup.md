@@ -1,5 +1,5 @@
 # Script for flashing the SD-card
-- Use [turtlewriter](https://github.com/m4lik/turtlewriter) for creating sd-card images
+- Run `setup.py` from [turtlewriter](https://github.com/m4lik/turtlewriter) for creating sd-card images
 - Recommended image: armhf for Raspberry PI 3B from [here](http://cdimage.ubuntu.com/releases/18.04.3/release/)
 - Use `xz -d ubuntu...img.xz` to decompress
 - Use `lsblk` for displaying the SD-card mount point
