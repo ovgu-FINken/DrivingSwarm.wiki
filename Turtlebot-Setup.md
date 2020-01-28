@@ -5,6 +5,11 @@
 - Use `lsblk` for displaying the SD-card mount point
 - Turtlebot-number = number on SD-card
 
+## After first-run script is done (use `htop` to check)
+- `reboot`
+- `catkin build` in `~/DrivingSwarm/`
+- Install robot upstart as shown in [Multimaster Setup](multimaster-setup)
+
 # Manually
 - Setup ubuntu-server-image for Raspberry Pi 3b+
 - Install ros-packages
