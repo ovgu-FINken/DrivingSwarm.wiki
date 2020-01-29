@@ -20,8 +20,8 @@ timedatectl set-ntp on
 - **Symptom**: Can't reacht turtlebot / problems with multimaster hostname
 - Check for hostnames with `hostname` - If not correct / different on multiple devices, change in .bashrc:
 ```sh
-ROS_HOSTNAME=<hostname>.local
-ROS_MASTER_URI=http://<hostname>.local:11311
+ROS_HOSTNAME=<hostname>
+ROS_MASTER_URI=http://<hostname>:11311
 ```
 
 ## Build errors
@@ -35,3 +35,8 @@ ROS_MASTER_URI=http://<hostname>.local:11311
 - **Symptom**: On `sudo apt update` ros-packages throw errors
 - Check if all packages are installed [cf. here](turtlebook-setup)
 - Or re-add ros-package-sources [cf. here](turtlebook-setup)
+
+## Open serial
+- **Symptom**: `teleop_mm.launch` does not work, only few topics are published
+- `sudo systemctl status core` probably throws errors with `Could not open serial...`
+- As answered [here](https://answers.ros.org/question/207892/robot_upstart-could-not-open-port-devttyusb0/), robot upstart can not access `/dev/ttyACM0` (in our case), you have to create a udev-rule([cf. setup](turtlebot-setup))
