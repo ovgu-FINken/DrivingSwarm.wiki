@@ -8,3 +8,4 @@
 # Tools
 - [Gitman Documentation](https://gitman.readthedocs.io/en/latest/)
 - [Git Cheatsheet](https://ndpsoftware.com/git-cheatsheet.html#loc=local_repo;)
+- [Git flight rules](https://github.com/k88hudson/git-flight-rules)
