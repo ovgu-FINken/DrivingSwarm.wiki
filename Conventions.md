@@ -9,13 +9,13 @@
 
 # Packages
 ## Topics
-- Should be published in the namespace of the robot, so e.g.`turtlebot3/$Topicname`
+- Should be published in the namespace of the robot, so e.g.`/turtlebotX/$Topicname`
 ## General
 - Naming in snake_case
 - Set Sebastian Mai + yourself as maintainer
 - Use MIT-License ([ROS-Wiki](http://wiki.ros.org/DevelopersGuide#Licensing))
 ## Workflow
-- create package using `catkin create pkg *packagename*`
-- set all necessary parameters in `package.xml` (Description, Maintainer, License)
-- Package as submodule
+- Create package using `catkin create pkg *packagename*`
+- Set all necessary parameters in `package.xml` (Description, Maintainer, License)
+- Package as gitman-style submodule ([cf. documentation](https://gitman.readthedocs.io/en/latest/use-cases/submodules/))
 - Repository created by supervisor
