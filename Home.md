@@ -1,14 +1,16 @@
 # Welcome
 **NOTE:** Use the table in [here](sd-cards) for managing ownership of SD-cards / turtlebot-numbers!
+
+## Introduction
+- [Starting with DrivingSwarm](drivingswarm-start)
+- [Conventions](conventions)
+- [BehaviourAPI](behaviourapi)
+
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
 - [Multi-Master-Setup](multimaster-setup)
 - [SD-cards / numbers](sd-cards)
-
-## Introduction
-- [Conventions](conventions)
-- [BehaviourAPI](behaviourapi)
 
 ## Packages
 - [core](core)
