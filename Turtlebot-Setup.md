@@ -6,15 +6,19 @@
 - Turtlebot-number = number on SD-card
 
 ## After first-run script is done (use `htop` to check)
-- `reboot`
-- (2020.01.28) Script does not install `ros-melodic-hls-lfcd-lds-driver`
-  - Use `sudo apt install` for installing
-  - Afterwards do `sudo chmod a+rw /dev/ttyACM0`
-  - `reboot`
+- `sudo reboot`
 - `catkin build` in `~/DrivingSwarm/`
   - Install additional needed packages with `apt`
   - Check whether distcc is used or not (cf. [common-fixes](common-errors#build-errors))
+- (2020.01.28) Script does not install `ros-melodic-hls-lfcd-lds-driver`
+  - Use `sudo apt install` for installing
+  - Afterwards create a udev-rule with `sudo nano /etc/udev/rules.d/laser_sensor.rules` with:
+```
+# sets rw for laser sensor
+KERNEL=="ttyACM0", MODE="0666"
+```
 - Install robot upstart as shown in [Multimaster Setup](multimaster-setup)
+- `sudo reboot`
 - **IMPORTANT**: As of now (2020.01.28) you have to edit `.bashrc` and edit `ROS_HOSTNAME` and `ROS_MASTER_URI` to the ip-adress / network-hostname
 
 # Manually
