@@ -6,7 +6,7 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 |       | 2      |
 |       | 3      |
 | Localisation (Jonathan) | 4      |
-|       | 5      |
+| Basti  | 5      |
 |       | 6      |
 |       | 7      |
 |       | 8      |
