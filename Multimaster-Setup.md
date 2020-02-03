@@ -1,6 +1,17 @@
 # Purpose
 Multi-master is used to get a decentralized network of ros-devices independent of another. This allows us to have a flexible setup, since no master has to run permanently.  
 # Usage
+
+**IMPORTANT!!!!** replace 
+```bash
+echo `LANG=C ifconfig...`
+```
+in `/opt/ros/melodic/lib/robot_upstart/getifip` with
+```bash
+
+```
+(old package in repository, if package is newer than 2019.12.13, ignore this text)
+
 1. To install the bootup-launchfile for a specific device, run:
     - For turtlebooks, use 
 ```rosrun robot_upstart install core/launch/turtlebook_bootup.launch```
