@@ -9,7 +9,7 @@
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
-- [robot_upstart-Setup](multimaster-setup)
+- [robot_upstart-Setup](robot_upstart-Setup)
 - [SD-cards / numbers](sd-cards)
 
 ## Packages
