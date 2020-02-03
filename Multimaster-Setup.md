@@ -8,7 +8,7 @@ echo `LANG=C ifconfig...`
 ```
 in `/opt/ros/melodic/lib/robot_upstart/getifip` with
 ```bash
-
+echo `LANG=C ifconfig $1 | perl -lne '/inet (addr:)?(.[^ ]+)/ && print $2'`
 ```
 (old package in repository, if package is newer than 2019.12.13, ignore this text)
 
