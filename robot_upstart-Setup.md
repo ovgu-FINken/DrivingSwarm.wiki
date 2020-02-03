@@ -2,7 +2,7 @@
 Multi-master is used to get a decentralized network of ros-devices independent of another. This allows us to have a flexible setup, since no master has to run permanently.  
 # Usage
 
-**IMPORTANT!!!!** replace 
+**IMPORTANT** (2020-02-03): replace 
 ```bash
 echo `LANG=C ifconfig...`
 ```
