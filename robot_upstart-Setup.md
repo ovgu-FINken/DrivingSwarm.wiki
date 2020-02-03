@@ -18,6 +18,7 @@ echo `LANG=C ifconfig $1 | perl -lne '/inet (addr:)?(.[^ ]+)/ && print $2'`
     - For turtlebots, use
 ```rosrun robot_upstart install core/launch/turtlebot_bootup.launch --symlink --setup /home/turtle/DrivingSwarm/src/core/cfg/upstart.sh --interface wlan0```
     - **Optionally** use `--symlink`, then the bootup-script is symlinked, you can then reload with `sudo systemctl restart core`
+    - Edit `DrivingSwarm/src/core/cfg/upstart.sh` and change `ROS_HOSTNAME` to the respective ip-adress / hostname
 2. Activate Service using `sudo systemctl start core`
 
 ## If you want to add new modules to the bootup (non-symlink)
