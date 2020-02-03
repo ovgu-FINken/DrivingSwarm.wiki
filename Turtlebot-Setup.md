@@ -14,6 +14,7 @@
   - Use `sudo apt install` for installing
 - Copy the udev-rules file from `turtlebot3/turtlebot3_bringup/99-....rules` to `/etc/udev/rules.d/`
 - Install robot_upstart as shown in [robot_upstart-Setup](robot_upstart-setup)
+- Edit `DrivingSwarm/src/core/cfg/upstart.sh` and change `ROS_HOSTNAME` to the respective ip-adress/hostname
 - `sudo reboot`
 - **IMPORTANT** (2020-01-28): you have to edit `.bashrc` and edit `ROS_HOSTNAME` and `ROS_MASTER_URI` to the ip-adress / network-hostname
 
