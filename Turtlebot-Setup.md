@@ -4,6 +4,7 @@
 - Use `xz -d ubuntu...img.xz` to decompress
 - Use `lsblk` for displaying the SD-card mount point
 - Turtlebot-number = number on SD-card
+- Make sure, that the sd-card is not currently mounted
 
 ## After first-run script is done (use `htop` to check)
 - `sudo reboot`
