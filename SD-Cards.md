@@ -17,4 +17,4 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 |Camera Whycon|13|
 |Benedict|14|
 |        | 15 |
-|Benedict|16|
+|Benedict> Nicht beschriftet|16|
