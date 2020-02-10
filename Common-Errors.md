@@ -43,6 +43,7 @@ ROS_MASTER_URI=http://<hostname>:11311
 - `sudo systemctl status core` probably throws errors with `Could not open serial...`
 - As answered [here](https://answers.ros.org/question/207892/robot_upstart-could-not-open-port-devttyusb0/), robot upstart can not access `/dev/ttyACM0` (in our case), you have to create a udev-rule ([cf. setup](turtlebot-setup))
 
+# Turtlebook
 ## Gazebo-REST
 -**Symptom**: On roslaunch, gazebo throws `Error in REST request`
 - In `~/.ignition/fuel/config.yaml` replace
