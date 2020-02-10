@@ -4,6 +4,8 @@
 - [Package <x> not found](#package-not-found)
 - [Build errors](#build-errors)
 - [ros-package problems with apt update](#apt-update)
+- [Cannot open serial](#open-serial)
+- [Gazebo 'Error in REST request'](#gazebo-rest)
 
 # Turtlebot
 
@@ -40,3 +42,14 @@ ROS_MASTER_URI=http://<hostname>:11311
 - **Symptom**: `teleop_mm.launch` does not work, only few topics are published
 - `sudo systemctl status core` probably throws errors with `Could not open serial...`
 - As answered [here](https://answers.ros.org/question/207892/robot_upstart-could-not-open-port-devttyusb0/), robot upstart can not access `/dev/ttyACM0` (in our case), you have to create a udev-rule ([cf. setup](turtlebot-setup))
+
+## Gazebo-REST
+-**Symptom**: On roslaunch, gazebo throws `Error in REST request`
+- In `~/.ignition/fuel/config.yaml` replace
+```
+url: https://api.iginitionfuel.org
+```
+with
+```
+url: https://api.ignitionrobotics.org
+```
