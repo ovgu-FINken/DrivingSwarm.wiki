@@ -18,6 +18,7 @@
 - **IMPORTANT** (2020-01-28): Script does not install `ros-melodic-hls-lfcd-lds-driver`
   - Use `sudo apt install` for installing
 - Copy the udev-rules file from `turtlebot3/turtlebot3_bringup/99-....rules` to `/etc/udev/rules.d/`
+- Source `~/.bashrc`
 - Install robot_upstart as shown in [robot_upstart-Setup](robot_upstart-setup)
 - `sudo reboot`
 - **IMPORTANT** (2020-01-28): you have to edit `.bashrc` and edit `ROS_HOSTNAME` and `ROS_MASTER_URI` to the ip-adress / network-hostname
