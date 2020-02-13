@@ -11,6 +11,7 @@
 
 ## After first-run script is done (use `htop` to check)
 - `sudo reboot`
+- `gitman install` in `~/DrivingSwarm`
 - `catkin build` in `~/DrivingSwarm/`
   - Install additional needed packages with `apt`
   - Check whether distcc is used or not (cf. [common-fixes](common-errors#build-errors))
