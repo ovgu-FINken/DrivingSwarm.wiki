@@ -1,5 +1,8 @@
 # Using the script
 - Run `setup.py` from [turtlewriter](https://github.com/ovgu-FINken/turtlewriter) for creating sd-card images
+- Before running: Change `overlay/etc/netplan/01-netcfg.yml`
+  - Below `acces-points:` Change `swarmlab` to `turtle`
+  - Change `password` to the current password (ask peers)
 - Recommended image: armhf for Raspberry PI 3B from [here](http://cdimage.ubuntu.com/releases/18.04.3/release/)
 - Use `xz -d ubuntu...img.xz` to decompress
 - Use `lsblk` for displaying the SD-card mount point
