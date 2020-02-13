@@ -2,9 +2,9 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 
 | Owner | Number |
 |-------|--------|
-|       | 1      |
-|       | 2      |
-|       | 3      |
+| Localisation (Jonathan)      | 1      |
+| Localisation (Jonathan)      | 2      |
+| Localisation (Jonathan)      | 3      |
 | Localisation (Jonathan) | 4      |
 | Basti  | 5      |
 |       | 6      |
@@ -15,6 +15,6 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 | Alex | 11 |
 |      | 12 |
 |Camera Whycon|13|
-|Benedict|14|
+|        |14|
 |        | 15 |
-|Benedict nicht beschriftet<|16|
+|        |16|
