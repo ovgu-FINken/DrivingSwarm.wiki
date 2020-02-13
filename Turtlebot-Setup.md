@@ -9,6 +9,9 @@
 - Turtlebot-number = number on SD-card
 - Make sure, that the sd-card is not currently mounted
 
+(**NOTE**: When flashing multiple SD-cards some partitions might still be mounted under a random directory in /tmp
+This needs to be unmounted first)
+
 ## After first-run script is done (use `htop` to check)
 - `sudo reboot`
 - `gitman install` in `~/DrivingSwarm`
