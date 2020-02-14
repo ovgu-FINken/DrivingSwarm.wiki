@@ -6,6 +6,7 @@
 - [ros-package problems with apt update](#apt-update)
 - [Cannot open serial](#open-serial)
 - [Gazebo 'Error in REST request'](#gazebo-rest)
+- [Gazebo not starting new node](#gazebo-uri)
 
 # Turtlebot
 
@@ -45,7 +46,7 @@ ROS_MASTER_URI=http://<hostname>:11311
 
 # Turtlebook
 ## Gazebo-REST
--**Symptom**: On roslaunch, gazebo throws `Error in REST request`
+- **Symptom**: On roslaunch, gazebo throws `Error in REST request`
 - In `~/.ignition/fuel/config.yaml` replace
 ```
 url: https://api.iginitionfuel.org
@@ -54,3 +55,7 @@ with
 ```
 url: https://api.ignitionrobotics.org
 ```
+
+## Gazebo-URI
+- **Symptom**: Launching an additional gazebo-node on the same computer fails.
+- Cf. [Multiple gazebo-instances](gazebo-setup/#multiple-gazebo-instances)
