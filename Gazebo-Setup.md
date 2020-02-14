@@ -15,7 +15,6 @@
   - `world_file` for providing a specific world file
   - `gazebo_port` for setting the port for `GAZEBO_MASTER_URI` (cf. Multiple gazebo instances)
 ## Interfacing
-Nodes spawned for the respective bot should be launched in the respective namespace. Furthermore all topics and tf-frames should be mapped to `/<bot>/<topic>` and `<bot>/<frame>` so that there are no conflicts.
-## Multiple gazebo instances
-
-WIP @treegeist
+Nodes spawned for the respective bot should be launched in the respective namespace. Furthermore all topics and tf-frames should be mapped to `/<bot>/<topic>` and `<bot>/<frame>` so that there are no conflicts. The respective clock is mapped to `/<namespace of 'world-node'>/clock`.
+## Multiple gazebo-instances
+To start multiple gazebo-instances on one computer you have to change the environment variable `GAZEBO_MASTER_URI` to a new port (`http://localhost:<new port>`), default is `11345`. This port has to be the same for spawning multiple robots in one world.
