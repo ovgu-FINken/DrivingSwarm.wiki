@@ -1,3 +1,6 @@
+# Setup of new account
+WIP
+
 # Setup of MSI GS65 Stealth Thin 8RE
 ## Install Ubuntu 18.04
 1. Create bootable usb-medium with 18.04
