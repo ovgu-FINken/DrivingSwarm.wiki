@@ -11,8 +11,8 @@
 - [Turtlebot-Setup](turtlebot-setup)
 - [Simulation: gazebo-Setup](gazebo-setup)
 - [robot_upstart: MultiMaster-Setup](robot_upstart-Setup)
-- [slam-Setup](turtlebot-slam)
-- [amcl-Setup](turtlebot-amcl)
+- [SLAM-Setup](turtlebot-slam)
+- [AMCL-Setup](turtlebot-amcl)
 - [move_base-Setup](turtlebot-move_base)
 - [SD-cards / numbers](sd-cards)
 
