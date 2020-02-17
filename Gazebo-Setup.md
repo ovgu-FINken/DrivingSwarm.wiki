@@ -5,7 +5,8 @@
 
 # Using gazebo for simulating turtlebots
 
-## Launch files
+## `.launch`-files
+You can use the following available files for launching a new bot in gazebo. If you want to add a node you always want started to it, we recommend adding it there (please do not push upstream though!):
 - `gazebo_single.launch` for starting a single turtlebot in a specified world
 - `gazebo_world.launch` for starting only a specified world
 - `gazebo_bot.launch` for spawning a turtlebot into a running world
