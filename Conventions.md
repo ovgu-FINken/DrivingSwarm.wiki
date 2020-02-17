@@ -2,12 +2,23 @@
 ## Code-Style
 - Use snake_case for python variables and functions
 - Use CapWord for class names
-- Use 4 spaces for indentation
+- Use 4 spaces for each indentation level
 ## Misc
 - Use [yaml](https://en.wikipedia.org/wiki/YAML) for config-files, storage etc.
-- In `launch` files that are for single robots the argument `robot_name` should be used to set the robot specific params/prefixes
+- In `launch` files that are for single robots the argument `multi_robot_name` should be used to set the robot specific params/prefixes
+
+# Documentation
+**DOCUMENT AS MUCH AS YOU CAN.**  
+If it helped you, it will probably also help other people further down the line. Documentation should be in English, so that our international students can also benefit from your findings.
 
 # Packages
+## Documentation
+Create a wiki page under "Packages" of the wiki homepage. 
+This page should encompass:
+- Purpose - Why and what does your package do?
+- Usage - How do you use your package?
+- Possible Errors - Common errors with your package.
+You can also just refer to the guide further down the homepage.
 ## Topics
 - Should be published in the namespace of the robot, so e.g.`/turtlebotX/$Topicname`
 ## General
