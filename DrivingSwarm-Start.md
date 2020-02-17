@@ -19,7 +19,7 @@ To gain a first look at ROS, we highly recommend the following:
 The currently used robot-platform is the turtlebot3 (burger).
 It is a small, stacked robot, equipped with two motors, a LIDAR sensor, and batteries, controlled by both an additional board and a Raspberry Pi 3B+ (planned to be a Raspberry Pi 4B in future).
 They run Ubuntu Server 18.04 (armhf) and are therefore preferrably accessed via ssh.
-For getting started with using the real turtlebots, we recommend you checking out [this](turtlebot-setup) for setting up a new turtlebot (don't be afraid to ask your fellow students for help).
+For getting started with using the real turtlebots, we recommend you checking out [this](turtlebot-setup) for setting up a new turtlebot (don't be afraid to ask your fellow students for help). For setting up you also probably want a new [SD-card](sd-cards).
 Furthermore, we recommend reading up on the turtlebots by checking out the links [here](useful-links).
 
 # Simulation
