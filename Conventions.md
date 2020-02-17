@@ -19,8 +19,9 @@ This page should encompass:
 - Usage - How do you use your package?
 - Possible Errors - Common errors with your package.
 You can also just refer to the guide further down the homepage.
-## Topics
-- Should be published in the namespace of the robot, so e.g.`/turtlebotX/$Topicname`
+## Namespaces
+- Topics should be (configurably) published in the namespace of the robot / launching node, so e.g.`/turtlebotX/$Topicname`
+- TF-data should be (configurably) published in the namespace of the robot, so e.g. `turtlebotX/$frame_name`
 ## General
 - Naming in snake_case
 - Set Sebastian Mai + yourself as maintainer
