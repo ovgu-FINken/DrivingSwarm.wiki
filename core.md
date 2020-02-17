@@ -11,6 +11,6 @@ We had to adapt the original teleop-launchfile to work with our multi-master set
 cf. [BehaviourAPI](behaviourapi)
 # Possible Errors
 ## robot-upstart
-If some error appeared during startup of any of the modules specified in `(turtlebook|turtlebot)_bootup.launch`, those can probably be traced back using `sudo systemctl status core` and `sudo journalctl -u core` respectively `sudo journalctl -fu core` for following the output.
+If some error appeared during startup of any of the modules specified in `(turtlebook|turtlebot)_bootup.launch`, those can probably be traced back using `sudo systemctl status core` and `sudo journalctl -u core` respectively, use `sudo journalctl -fu core` for following the output.
 ## teleop_mm
 If something regarding teleop_mm does not work, it is most probably related to an error with the multi-master setup.
