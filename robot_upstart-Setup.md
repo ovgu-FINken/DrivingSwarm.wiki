@@ -1,5 +1,5 @@
 # Purpose
-Multi-master is used to get a decentralized network of ros-devices independent of another. This allows us to have a flexible setup, since no master has to run permanently.  
+Multi-master is used to get a decentralized network of ros-devices independent of another. This allows us to have a flexible setup, since no master has to run permanently. Furthermore, you can also have a relatively easily setup heterogenous population of real / simulated robots.
 # Usage
 
 **IMPORTANT** (2020-02-03): replace 
