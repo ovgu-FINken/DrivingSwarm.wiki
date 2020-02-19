@@ -1,8 +1,8 @@
 # Intro
-[move_base](wiki.ros.org/move_base is a package for robot navigation. It provides a ROS interface to the navigation stack of the robot. With this you can configure and execute local and global plans for navigation nad send goals on the map to drive to.
+[move_base](http://wiki.ros.org/move_base) is a package for robot navigation. It provides a ROS interface to the navigation stack of the robot. With this you can configure and execute local and global plans for navigation nad send goals on the map to drive to.
  
 # Setup
-move_base needs a map to create a costmap, an odom topic and the respective frames. The odom topic is provided by default, the map can be given by e.g. a [map_server](wiki.ros.org/map_server) (or [SLAM](turtlebot-slam) for that matter).
+move_base needs a map to create a costmap, an odom topic and the respective frames. The odom topic is provided by default, the map can be given by e.g. a [map_server](http://wiki.ros.org/map_server) (or [SLAM](turtlebot-slam) for that matter).
 
 # Usage
 - The most common use case is sending goals for the robot to drive to
