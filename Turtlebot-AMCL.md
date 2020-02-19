@@ -1,5 +1,5 @@
 # Intro
-[AMCL](wiki.ros.org/amcl) is a package for robot localisation in 2D.
+[AMCL](http://wiki.ros.org/amcl) is a package for robot localisation in 2D.
 It provides adaptive Monte Carlo localisation for a probabilistic localisation approach on the basis of a given map and laser scan data.
 
 # Setup
