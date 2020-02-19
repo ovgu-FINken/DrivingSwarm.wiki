@@ -36,7 +36,7 @@ sudo apt install -y python-rosinstall python-rosinstall-generator python-wstool 
 9. Clone repo: `git clone https://github.com/ovgu-FINken/DrivingSwarm.git && cd DrivingSwarm`
 10. Install dependencies: `catkin_make`
 11. Add the environment variables to the .bashrc: `nano ~/.bashrc`
-12. Add the following lines, replacing <hostname> with the name of the machine (specified during setup): 
+12. Add the following lines, replacing <hostname> with the name of the machine (specified by Michael, ask in the lab): 
 ```
 export ROS_MASTER_URI=http://<hostname>:11311
 export ROS_HOSTNAME=<hostname>
@@ -48,10 +48,10 @@ source ~/DrivingSwarm/devel/setup.bash
 14. Reload .bashrc: `source ~/.bashrc`
 
 ## Setup distcc
-0. Check if distcc is installed with `distcc --version`  (If not, install it with `sudo apt install -y distcc`)
-1. Edit the distcc-config-file: `sudo nano /etc/default/distcc` and add
+1. Check if distcc is installed with `distcc --version`  (If not, install it with `sudo apt install -y distcc`)
+2. Edit the distcc-config-file: `sudo nano /etc/default/distcc` and add
 ```sh
 STARTDISTCC="true"
 ALLOWEDNETS="127.0.0.1 <raspberry-ip>"
 ```
-2. Restart the turtlebook
+3. Restart the turtlebook
