@@ -1,5 +1,16 @@
-# Setup of new account
-WIP
+# Setup of a new account
+1. Get an admin / your supervisor to create a new account for you / your team.
+2. Add the following lines, replacing <hostname> with the name of the machine (specified by Michael, ask in the lab): 
+```
+export ROS_MASTER_URI=http://<hostname>:11311
+export ROS_HOSTNAME=<hostname>
+export TURTLEBOT3_MODEL=burger
+source /opt/ros/melodic/setup.bash
+source ~/DrivingSwarm/devel/setup.bash
+```
+3. Clone the repository into `~/DrivingSwarm`
+4. Use `exec $SHELL` to resource your bash
+5. Do `catkin build` in `~/DrivingSwarm/`
 
 # Setup of MSI GS65 Stealth Thin 8RE
 ## Install Ubuntu 18.04
