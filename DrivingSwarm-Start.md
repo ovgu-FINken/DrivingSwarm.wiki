@@ -6,6 +6,11 @@ Read up on the project's structure, ROS, and how to set up the real and fake rob
 The DrivingSwarm project was created at the swarmlab, Otto-von-Guericke-Universität in Magdeburg, Germany.
 It serves as a research platform for swarm and multi-agent robotics of smaller scale. 
 For working / contributing on/to this project, we recommend to check out these [conventions](conventions), to ensure some level of quality here.
+
+## Repository
+![gitman-vis](https://github.com/ovgu-FINken/DrivingSwarm/blob/master/doc/gitman/gitman_doc.png)
+The repository uses [gitman](http://gitman.readthedocs.io) for managing ROS-packages as "submodules". This means, that the packages are actually cloned into a hidden `.gitman`-directory, which is managed in `gitman.yml`. The "directories" in `src/` are actually symbolic links, pointing to the `.gitman`-equivalent.
+
 # ROS-Intro
 ROS, the **r**obot **o**perating **s**ystem, is a robotics middleware, designed for controlling, interacting and interfacing with (multiple) robots.
 Our setup is based on Ubuntu Linux 18.04 and the (recommended) distribution "Melodic Morenia".
