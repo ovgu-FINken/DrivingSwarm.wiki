@@ -9,7 +9,7 @@ you will probably want to be able to coordinate them from an unified point / pot
 
 ## How it works
 
-![BehaviourAPI example graph](https://github.com/ovgu-FINken/DrivingSwarm/blob/master/doc/BehaviourAPI/BehaviourAPI_doku.png)
+![BehaviourAPI example graph](https://github.com/ovgu-FINken/DrivingSwarm/blob/master/doc/BehaviourAPI/BehaviourAPI_doc.png)
 
 The BehaviourAPI builds on ROS services and the ROS actionlib (and it's SimpleActionClient / -Server).
 An instance of `aserver` needs to run on the coordination target, this starts a SimpleActionServer and then waits for goals / actions.
