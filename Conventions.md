@@ -17,18 +17,21 @@ If it helped you, it will probably also help other people further down the line.
 - Naming in snake_case
 - Set Sebastian Mai + yourself as maintainer
 - Use MIT-License ([ROS-Wiki](http://wiki.ros.org/DevelopersGuide#Licensing))
+
+## Workflow
+- Create package using `catkin create pkg package_name`
+- Set all necessary parameters in `package.xml` (Description, Maintainer, License)
+- Repository created by supervisor
+- Package as gitman-style submodule ([cf. documentation](https://gitman.readthedocs.io/en/latest/use-cases/submodules/))
+- Create a wiki page for your package
+
 ## Documentation
 Create a wiki page under "Packages" of the wiki homepage. 
 This page should encompass:
 - Purpose - Why and what does your package do?
 - Usage - How do you use your package?
 - Possible Errors - Common errors with your package.
-You can also just refer to the guide further down the homepage.
-## Workflow
-- Create package using `catkin create pkg *packagename*`
-- Set all necessary parameters in `package.xml` (Description, Maintainer, License)
-- Repository created by supervisor
-- Package as gitman-style submodule ([cf. documentation](https://gitman.readthedocs.io/en/latest/use-cases/submodules/))
+You can also just refer to the guide further down the wiki-home.
 
 ## Namespaces
 - Topics should be (configurably) published in the namespace of the robot / launching node, so e.g.`/turtlebotX/$Topicname`
