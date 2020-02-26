@@ -1,7 +1,7 @@
 ## Basic Structure
-The Localization Systems consists of 3 Subsystems 
+The Localization Systems consists of 3 Subsystems
+* Camera-based localization using a usb-camera connected to a turtlebook  
 * Map-based localization using the Laser-Scanner 
-* Camera-based localization using a usb-camera connected to a turtlebook 
 * UWB-based localization using UWB-modules distributed in the lab and connected to the robot and a turtlebook
 
 ## Setup 
@@ -11,6 +11,23 @@ The Localization Systems consists of 3 Subsystems
 * Map-based localization 
   * todo
 * DWM-based localization 
-  * todo
+  * clone DrivingSwarm Repo (this Repo) (on Turtlebots and Turltebook) if not already done
+  * checkout WTP_Localization Branch 
+  * run `gitman update` in the main folder of the repo 
+  * run `catkin build` in the main folder of the repo
+  * on each turtle bot go to `src/driving_swarm_positioning/src` then run `sudo chmod +x dwmSetup.bash` and `sudo ./dwmSetup.bash`
+  * make sure that the turtle bots have a dwm1000 module connected to it
+ 
 ## Usage 
-* todo! !!!
+* Camera-based localization 
+  * 
+* Map-based localization 
+* DWM-based localization 
+  * Startup all turtle bots needed (make sure a DWM module is connected)
+  * After boot up of the turtle bots, turn on Anchor nodes
+    * Power to power supply next to the door 
+    * insert blue USB-connector to brain (first computer next to the shelves)
+    * NOTE: Once the Anchor nodes are running, the modules on the turtle bots send messages via UART. If data is sent to the Raspberry Pi via UART while boot up, the raspberry pi wont boot properly --> make sure the turtle bots are boot up before turning on anchor nodes (or before connecting local modules)   
+  * connect the DWM module (the one with the UART-converter) via USB to the turtlebook
+  * run `roslaunch driving_swarm_positioning pos_pub.launch` on the turtlebook
+  * run `rosrun driving_swarm_positioning turtle_transform.py` on each turtlebot locally in its namespace  
