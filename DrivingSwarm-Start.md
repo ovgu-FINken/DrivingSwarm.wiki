@@ -8,7 +8,7 @@ It serves as a research platform for swarm and multi-agent robotics of smaller s
 For working / contributing on/to this project, we recommend to check out these [conventions](conventions), to ensure some level of quality here.
 
 ## Repository
-![gitman-vis](https://github.com/ovgu-FINken/DrivingSwarm/blob/master/doc/gitman/gitman_doc.png)
+[[media/gitman/gitman_doc.png]]
 The repository uses [gitman](http://gitman.readthedocs.io) for managing ROS-packages as "submodules". This means, that the packages are actually cloned into a hidden `.gitman`-directory, which is managed in `gitman.yml`. The "directories" in `src/` are actually symbolic links, pointing to the `.gitman`-equivalent.
 
 # ROS-Intro
