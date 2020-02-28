@@ -9,8 +9,8 @@
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
 - [Turtlebot-Setup](turtlebot-setup)
-- [Simulation: gazebo-Setup](gazebo-setup)
-- [robot_upstart: MultiMaster-Setup](robot_upstart-Setup)
+- [gazebo-Setup (Simulation)](gazebo-setup)
+- [MultiMaster-Setup (robot_upstart)](robot_upstart-Setup)
 - [SLAM-Setup](turtlebot-slam)
 - [AMCL-Setup](turtlebot-amcl)
 - [move_base-Setup](turtlebot-move_base)
