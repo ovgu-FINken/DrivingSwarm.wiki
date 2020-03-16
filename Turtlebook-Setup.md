@@ -8,7 +8,7 @@ export TURTLEBOT3_MODEL=burger
 source /opt/ros/melodic/setup.bash
 source ~/DrivingSwarm/devel/setup.bash
 ```
-3. Clone the repository into `~/DrivingSwarm`
+3. Clone the repository into `~/DrivingSwarm` and use `gitman install` to clone recursively
 4. Use `exec $SHELL` to resource your bash
 5. Do `catkin build` in `~/DrivingSwarm/`
 
