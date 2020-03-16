@@ -1,6 +1,6 @@
 # Setup of a new account
 1. Get an admin / your supervisor to create a new account for you / your team.
-2. Add the following lines, replacing <hostname> with the name of the machine (specified by Michael, ask in the lab): 
+2. Add the following lines to `~/.bashrc`, replacing <hostname> with the name of the machine (specified by Michael, ask in the lab): 
 ```
 export ROS_MASTER_URI=http://<hostname>:11311
 export ROS_HOSTNAME=<hostname>
