@@ -2,6 +2,7 @@
 - ([Setup the turtlebook](turtlebook-setup))
 - Enable (uncomment) `turtlebot3_simulation` as a package in `gitman.yml`
 - `gitman install` and `catkin build` (and install `gazebo` and `gazebo-ros` if necessary)
+**IMPORTANT** (2020-03-17): replace `http://api.ignitionfuel.org` with `https://fuel.ignitionrobotics.org/` in `~/.ignition/fuel/config.yaml`.
 
 # Using gazebo for simulating turtlebots
 
