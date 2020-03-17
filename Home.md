@@ -20,6 +20,7 @@
 - [core](core)
 - [base_behaviour (WIP)](base_behaviour)
 - [whycon (Camera Tracking)](camera-tracking)
+- [driving_swarm_evolution (Evolutionary Robotics)](driving_swarm_evolution)
 
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
