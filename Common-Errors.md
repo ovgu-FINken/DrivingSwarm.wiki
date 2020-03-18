@@ -4,6 +4,7 @@
 - [Package <x> not found](#package-not-found)
 - [Build errors](#build-errors)
 - [ros-package problems with apt update](#apt-update)
+- [Can not get ip address from wlan0](#ip-address-wlan0)
 - [Cannot open serial](#open-serial)
 - [Gazebo 'Error in REST request'](#gazebo-rest)
 - [Gazebo not starting new node](#gazebo-uri)
@@ -38,6 +39,10 @@ ROS_MASTER_URI=http://<hostname>:11311
 - **Symptom**: On `sudo apt update` ros-packages throw errors
 - Check if all packages are installed [cf. here](turtlebook-setup)
 - Or re-add ros-package-sources [cf. here](turtlebook-setup)
+
+## IP-address wlan0
+- **Symptom**: core-service reports 'Can not get ip-adress from wlan0'
+- Follow the instructions [here](robot_upstart-Setup) to replace a line in a script in `/var/opt...`
 
 ## Open serial
 - **Symptom**: `teleop_mm.launch` does not work, only few topics are published
