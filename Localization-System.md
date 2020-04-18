@@ -11,10 +11,22 @@ It contains three new packages
    * contains the msg types
 
 ## Basic Structure
+
 The Localization Systems consists of 3 Subsystems
 * Camera-based localization using a usb-camera connected to a turtlebook  
 * Map-based localization using the Laser-Scanner 
 * UWB-based localization using UWB-modules distributed in the lab and connected to the robot and a turtlebook
+
+TF
+
+    world: root coordinate system
+        loc_system_<name>: root coordinate system of particular localisation system
+            loc_system_<name>/target<j>: target coordinate system
+
+Only publish transformations between adjacent coordinate systems! Mapping from target to robot has to be done separately.
+Additional ROS Topics
+
+    /loc_system_meta_<name>: localisation_msgs/localisation_meta
 
 ## Setup 
 * Camera-based localization
