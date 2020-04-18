@@ -1,3 +1,6 @@
+## Typical usage
+`roslaunch driving_swarm_loc_sim simulate.launch robot_amount:=5`
+
 ## Launch files
 * amcl.launch
 * fake_localisation.launch
@@ -17,6 +20,3 @@ Contains a map for the simulation. The size is nearly the same as in the swarm l
 ## urdf
 
 ## worlds
-
-## Typical usage
-`roslaunch driving_swarm_loc_sim simulate.launch robot_amount:=5`
