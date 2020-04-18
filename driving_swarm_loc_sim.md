@@ -1,13 +1,14 @@
-## launch
+## Launch files
 * amcl.launch
 * fake_localisation.launch
 * fake_turtlebot_assign.launch
 * init_robots.launch
 * simulate.launch
 
-## maps
+## Maps
+Contains a map for the simulation. The size is nearly the same as in the swarm lab.
 
-## nodes
+## Nodes
 * [fake_localisation](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_localisation)
     * a fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations
 * [fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
@@ -17,4 +18,5 @@
 
 ## worlds
 
-## Usage
+## Typical usage
+`roslaunch driving_swarm_loc_sim simulate.launch robot_amount:=5`
