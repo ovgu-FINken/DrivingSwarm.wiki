@@ -1,3 +1,15 @@
+# Documentation for the driving swarm project
+
+The Project is located in the [WTP-Localisation Branch](https://github.com/ovgu-FINken/DrivingSwarm/tree/WTP-Localisation)
+
+It contains three new packages
+* driving_swarm_loc
+   * contains the stuff that is needed in the real world application
+* driving_swarm_loc_sim
+   * contains the simulation, fake localization systems, maps etc.
+* driving_swarm_msgs
+   * contains the msg types
+
 ## Basic Structure
 The Localization Systems consists of 3 Subsystems
 * Camera-based localization using a usb-camera connected to a turtlebook  
