@@ -1,5 +1,5 @@
 # Documentation for the driving swarm project
-
+[[media/localization/tf_tree.png]]
 The Project is located in the [WTP-Localisation Branch](https://github.com/ovgu-FINken/DrivingSwarm/tree/WTP-Localisation)
 
 It contains three new packages
