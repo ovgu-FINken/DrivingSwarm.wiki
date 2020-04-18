@@ -1,0 +1,204 @@
+digraph graphname {
+	graph [bb="0,0,2801.9,724",
+		compound=True,
+		rank=same,
+		rankdir=TB,
+		ranksep=0.2
+	];
+	node [label="\N"];
+	world	 [height=0.5,
+		label=world,
+		pos="2076.9,653",
+		shape=ellipse,
+		width=0.86659];
+	map	 [height=0.5,
+		label=map,
+		pos="1368.9,526",
+		shape=ellipse,
+		width=0.75];
+	world -> map	 [
+		lp="1725.9,589.5",
+		penwidth=1,
+		];
+	loc_system_fake_camera	 [height=0.5,
+		label=loc_system_fake_camera,
+		pos="1861.9,526",
+		shape=ellipse,
+		width=2.7984];
+	world -> loc_system_fake_camera	 [
+		lp="1985.4,589.5",
+		penwidth=1,
+		];
+	loc_system_fake_UWB	 [height=0.5,
+		label=loc_system_fake_UWB,
+		pos="2109.9,526",
+		shape=ellipse,
+		width=2.6539];
+	world -> loc_system_fake_UWB	 [
+		lp="2154.9,589.5",
+		penwidth=1,
+		];
+	tb3_1	 [height=0.5,
+		label=tb3_1,
+		pos="2253.9,526",
+		shape=ellipse,
+		width=0.84854];
+	world -> tb3_1	 [
+		lp="2382.4,589.5",
+		penwidth=1,
+		];
+	tb3_2	 [height=0.5,
+		label=tb3_2,
+		pos="2537.9,526",
+		shape=ellipse,
+		width=0.84854];
+	world -> tb3_2	 [
+		lp="2671.4,589.5",
+		penwidth=1,
+		];
+	tb3_2__odom	 [height=0.5,
+		label="tb3_2/odom",
+		pos="1096.9,399",
+		shape=ellipse,
+		width=1.4985];
+	map -> tb3_2__odom	 [
+		lp="1284.4,462.5",
+		penwidth=1,
+		];
+	tb3_1__odom	 [height=0.5,
+		label="tb3_1/odom",
+		pos="1368.9,399",
+		shape=ellipse,
+		width=1.4985];
+	map -> tb3_1__odom	 [
+		lp="1449.4,462.5",
+		penwidth=1,
+		];
+	loc_system_fake_UWB__target1	 [height=0.5,
+		label="loc_system_fake_UWB/target1",
+		pos="2129.9,399",
+		shape=ellipse,
+		width=3.3941];
+	loc_system_fake_UWB__tb3_1	 [height=0.5,
+		label="loc_system_fake_UWB/tb3_1",
+		pos="2129.9,272",
+		shape=ellipse,
+		width=3.2858];
+	loc_system_fake_UWB__target1 -> loc_system_fake_UWB__tb3_1	 [
+		lp="2236.9,335.5",
+		penwidth=1,
+		];
+	loc_system_fake_UWB__target2	 [height=0.5,
+		label="loc_system_fake_UWB/target2",
+		pos="2391.9,399",
+		shape=ellipse,
+		width=3.3941];
+	loc_system_fake_UWB__tb3_2	 [height=0.5,
+		label="loc_system_fake_UWB/tb3_2",
+		pos="2391.9,272",
+		shape=ellipse,
+		width=3.2858];
+	loc_system_fake_UWB__target2 -> loc_system_fake_UWB__tb3_2	 [
+		lp="2498.9,335.5",
+		penwidth=1,
+		];
+	loc_system_fake_camera__target1	 [height=0.5,
+		label="loc_system_fake_camera/target1",
+		pos="1588.9,399",
+		shape=ellipse,
+		width=3.5386];
+	loc_system_fake_camera -> loc_system_fake_camera__target1	 [
+		lp="1777.4,462.5",
+		penwidth=1,
+		];
+	loc_system_fake_camera__target2	 [height=0.5,
+		label="loc_system_fake_camera/target2",
+		shape=ellipse,
+		width=3.5386];
+	loc_system_fake_camera -> loc_system_fake_camera__target2	 [
+		lp="1942.4,462.5",
+		penwidth=1,
+		];
+	loc_system_fake_camera__tb3_2	 [height=0.5,
+		label="loc_system_fake_camera/tb3_2",
+		shape=ellipse,
+		width=3.4122];
+	loc_system_fake_camera__target1 -> loc_system_fake_camera__tb3_2	 [
+		lp="1687.4,335.5",
+		penwidth=1,
+		];
+	tb3_2__base_footprint	 [height=0.5,
+		label="tb3_2 TF Tree",
+		shape=ellipse,
+		width=2.329];
+	loc_system_fake_camera__tb3_1	 [height=0.5,
+		label="loc_system_fake_camera/tb3_1",
+		shape=ellipse,
+		width=3.4122];
+	loc_system_fake_camera__target2 -> loc_system_fake_camera__tb3_1	 [
+		lp="1956.4,335.5",
+		penwidth=1,
+		];
+	tb3_2__odom -> tb3_2__base_footprint	 [
+		lp="1159.4,335.5",
+		penwidth=1,
+		];
+	loc_system_fake_UWB -> loc_system_fake_UWB__target1	 [
+		lp="2206.4,462.5",
+		penwidth=1,
+		];
+	loc_system_fake_UWB -> loc_system_fake_UWB__target2	 [
+		lp="2453.4,462.5",
+		penwidth=1,
+		];
+	tb3_1__base_footprint	 [height=0.5,
+		label="tb3_1 TF Tree",
+		shape=ellipse,
+		width=2.329];
+	tb3_1__odom -> tb3_1__base_footprint	 [
+		lp="1449.4,335.5",
+		penwidth=1,
+		];
+	loc_system_AMCL__target2	 [height=0.5,
+		label="loc_system_AMCL/target2",
+		pos="653.39,399",
+		shape=ellipse,
+		width=2.997];
+	loc_system_AMCL__tb3_2	 [height=0.5,
+		label="loc_system_AMCL/tb3_2",
+		pos="653.39,272",
+		shape=ellipse,
+		width=2.8706];
+	loc_system_AMCL__target2 -> loc_system_AMCL__tb3_2	 [
+		lp="765.39,335.5",
+		penwidth=1,
+		];
+	loc_system_AMCL	 [height=0.5,
+		label=loc_system_AMCL,
+		shape=ellipse,
+		width=2.2567];
+	world -> loc_system_AMCL	 [
+		lp="872.39,589.5",
+		penwidth=1,
+		];
+	loc_system_AMCL -> loc_system_AMCL__target2	 [
+		lp="766.39,462.5",
+		penwidth=1,
+		];
+	loc_system_AMCL__target1	 [height=0.5,
+		label="loc_system_AMCL/target1",
+		shape=ellipse,
+		width=2.997];
+	loc_system_AMCL -> loc_system_AMCL__target1	 [
+		lp="1014.4,462.5",
+		penwidth=1,
+		];
+	loc_system_AMCL__tb3_1	 [height=0.5,
+		label="loc_system_AMCL/tb3_1",
+		shape=ellipse,
+		width=2.8706];
+	loc_system_AMCL__target1 -> loc_system_AMCL__tb3_1	 [
+		lp="1012.4,335.5",
+		penwidth=1,
+		];
+}
