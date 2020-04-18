@@ -6,7 +6,25 @@ This package contains all the stuff that is not only needed for simulation
 ## Possible Errors
 
 ## Nodes
-* [assign_turtle_ids](https://github.com/ovgu-FINken/DrivingSwarm/wiki/assign_turtle_ids)
+### [assign_turtle_ids](https://github.com/ovgu-FINken/DrivingSwarm/wiki/assign_turtle_ids)
+In our scenario not all localisation systems know which turtlebot belongs to which target they are tracking.
+This nodes transfers this information from localisation systems that do have the mapping from target to turtlebot.
+
+**Example:**
+There are 3 robots which are simultaneously tracked by the UWB and camera localisation system.
+The camera simply sees three targets, but cannot assign them any ids, as they look identical.
+The UWB system however, can uniquely identify the robots by the id that is sent by the DWM modules.
+
+For each target in one localisation system this nodes finds the nearest neighbor in the other localisation system and transfers the target->robot mapping information.
+
+**Example Usage**:
+```xml
+  <node pkg="driving_swarm_loc" type="assign_turtle_ids" name="assign_turtle_ids">
+    <param name="loc_system_source" value="loc_system_fake_UWB"/>
+    <param name="loc_system_target" value="loc_system_fake_camera"/>
+  </node>
+```
+
 * [combined_output](https://github.com/ovgu-FINken/DrivingSwarm/wiki/combined_output)
 * [convert_amcl_tf_tree](https://github.com/ovgu-FINken/DrivingSwarm/wiki/convert_amcl_tf_tree)
 * [find_map_to_world_transform](https://github.com/ovgu-FINken/DrivingSwarm/wiki/find_map_to_world_transform)
