@@ -1,5 +1,5 @@
 ## Purpose
-A fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations.
+A fully configurable fake localization system, that takes the data from gazebo and can add noise and fixed transformations.
 
 It publishes the meta data according to the given loc_system_name.
 
