@@ -31,7 +31,7 @@ see: [driving_swarm_msgs-Package](https://github.com/ovgu-FINken/DrivingSwarm/wi
     /loc_system_meta_<name>: localisation_msgs/localisation_meta
 
 
-## Setup 
+## Setup (for real world robots - old?)
 * Camera-based localization
   * [Camera-Localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Camera-Tracking)
   * the calibration is done with the backside of the poster located in the swarmlab (markers already placed) needs to be placed to a specific position for calibration (TODO: describe / mark where)  
