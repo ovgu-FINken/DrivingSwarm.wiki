@@ -30,7 +30,7 @@ This nodes takes a dictionary of localisation system prefixes and according weig
 
 **Example Usage:**
 ```xml
-  <node name="driving_swarm_combined_output" pkg="driving_swarm_loc" type="combined_output" args="" respawn="false" output="screen">
+  <node name="driving_swarm_combined_output" pkg="driving_swarm_loc" type="combined_output">
     <rosparam param="loc_systems">
         {
          loc_system_fake_UWB: {weight: 0.3},
