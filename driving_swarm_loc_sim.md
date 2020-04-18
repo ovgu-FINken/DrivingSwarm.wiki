@@ -1,5 +1,10 @@
+## Purpose
+This package contains the simulation related stuff. The camera and usb system are replaced by two fake_localisation-nodes. 
+
 ## Typical usage
 `roslaunch driving_swarm_loc_sim simulate.launch robot_amount:=5`
+
+## Possible Errors
 
 ## Launch files
 * amcl.launch
