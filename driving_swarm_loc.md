@@ -51,4 +51,13 @@ By default it uses 'AMCL' as localisation system and 'map' as source frame. But 
 </node>
 ```
 
-* [find_map_to_world_transform](https://github.com/ovgu-FINken/DrivingSwarm/wiki/find_map_to_world_transform)
+### [find_map_to_world_transform](https://github.com/ovgu-FINken/DrivingSwarm/wiki/find_map_to_world_transform)
+This node is used to find the world->map transformation. In other words: the transformation between the coordinate frame of amcl and the coordinate frame of the camera.
+It uses the Coheren Point Drift algorithm to do so. The [pycpd](https://github.com/siavashk/pycpd) implementation is used.
+
+**Example Usage:**
+```xml
+<node pkg="driving_swarm_loc" type="find_map_to_world_transform" name="find_map_to_world_transform">
+  <param name="bot_count" value="$(arg robot_amount)"/>
+</node>
+```
