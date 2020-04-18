@@ -1,4 +1,5 @@
 ### localisation_meta.msg
+Every localization system should send this message to 
 
 `bool has_orientation`
 
