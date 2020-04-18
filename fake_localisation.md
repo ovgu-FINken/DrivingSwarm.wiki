@@ -1,3 +1,5 @@
+Publishes the meta data according to the given loc_system_name.
+
 ## Parameters
 
 bot_count default="1"
