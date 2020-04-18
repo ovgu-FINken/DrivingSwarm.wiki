@@ -40,5 +40,15 @@ This nodes takes a dictionary of localisation system prefixes and according weig
     </rosparam>
   </node>
 ```
-* [convert_amcl_tf_tree](https://github.com/ovgu-FINken/DrivingSwarm/wiki/convert_amcl_tf_tree)
+### [convert_amcl_tf_tree](https://github.com/ovgu-FINken/DrivingSwarm/wiki/convert_amcl_tf_tree)
+Converts the map->odom->tb/base_footprint transformation into a loc_system_AMCL->loc_system_AMCL/targetX transformation in order to comply with the format used by the other localisation systems. This requires a valid world->map transformation. (e.g. the one found by `find_map_to_world_transform`)
+By default it uses 'AMCL' as localisation system and 'map' as source frame. But this can be changed with the `~loc_system_name`and the `~source_frame` ros paramters.
+
+**Example Usage:**
+```xml
+<node name="convert_amclt_tf_tree" pkg="driving_swarm_loc" type="convert_amcl_tf_tree">
+    <param name="bot_count" type="int" value="3"/>
+</node>
+```
+
 * [find_map_to_world_transform](https://github.com/ovgu-FINken/DrivingSwarm/wiki/find_map_to_world_transform)
