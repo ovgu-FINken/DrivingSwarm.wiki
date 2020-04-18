@@ -3,7 +3,7 @@ The Project is located in the [WTP-Localisation Branch](https://github.com/ovgu-
 
 It contains three new packages
 * [driving_swarm_loc](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_loc)
-   * contains the stuff that is needed in the real world application
+   * contains the stuff that is also needed in the real world application
 * [driving_swarm_loc_sim](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_loc_sim)
    * contains the simulation, fake localization systems, maps etc.
 * [driving_swarm_msgs](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_msgs)
