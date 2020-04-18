@@ -1,5 +1,4 @@
 # Documentation for the driving swarm project
-[[media/localization/tf_tree.png]]
 The Project is located in the [WTP-Localisation Branch](https://github.com/ovgu-FINken/DrivingSwarm/tree/WTP-Localisation)
 
 It contains three new packages
@@ -17,16 +16,19 @@ The Localization Systems consists of 3 Subsystems
 * Map-based localization using the Laser-Scanner 
 * UWB-based localization using UWB-modules distributed in the lab and connected to the robot and a turtlebook
 
-TF
+[[media/localization/tf_tree.png]]
 
+### TF
     world: root coordinate system
         loc_system_<name>: root coordinate system of particular localisation system
-            loc_system_<name>/target<j>: target coordinate system
+            loc_system_<name>/target<i>: target coordinate system
+                loc_system_<name>/tb3_<j>: same as target coordinate system but this is mapped to the right turtle bot
+        tb3_<j>: Position as combined output of the localization system
 
-Only publish transformations between adjacent coordinate systems! Mapping from target to robot has to be done separately.
-Additional ROS Topics
-
+### Additional ROS Topics
+see: [driving_swarm_msgs-Package](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_msgs)
     /loc_system_meta_<name>: localisation_msgs/localisation_meta
+
 
 ## Setup 
 * Camera-based localization
