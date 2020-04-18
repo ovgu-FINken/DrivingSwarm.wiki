@@ -25,6 +25,20 @@ For each target in one localisation system this nodes finds the nearest neighbor
   </node>
 ```
 
-* [combined_output](https://github.com/ovgu-FINken/DrivingSwarm/wiki/combined_output)
+### [combined_output](https://github.com/ovgu-FINken/DrivingSwarm/wiki/combined_output)
+This nodes takes a dictionary of localisation system prefixes and according weights and computes the weighted average position for each turtlebot. It then publishes a transformation from `world` to each turtlebot.
+
+**Example Usage:**
+```xml
+  <node name="driving_swarm_combined_output" pkg="driving_swarm_loc" type="combined_output" args="" respawn="false" output="screen">
+    <rosparam param="loc_systems">
+        {
+         loc_system_fake_UWB: {weight: 0.3},
+         loc_system_fake_camera: {weight: 1},
+         loc_system_AMCL: {weight: 1}
+        }
+    </rosparam>
+  </node>
+```
 * [convert_amcl_tf_tree](https://github.com/ovgu-FINken/DrivingSwarm/wiki/convert_amcl_tf_tree)
 * [find_map_to_world_transform](https://github.com/ovgu-FINken/DrivingSwarm/wiki/find_map_to_world_transform)
