@@ -1,5 +1,8 @@
 Publishes the meta data according to the given loc_system_name.
 
+## Typical usage
+`roslaunch driving_swarm_loc_sim/fake_localisation fakelocalisation.launch botcount:=3 loc_system_name:="fake_uwb"`
+
 ## Parameters
 
 bot_count default="1"
