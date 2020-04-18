@@ -3,7 +3,7 @@ A fully configurable fake localization system that takes the data from gazebo an
 It publishes the meta data according to the given loc_system_name.
 
 ## Typical usage
-`roslaunch driving_swarm_loc_sim/fake_localisation fakelocalisation.launch botcount:=3 loc_system_name:="fake_uwb"`
+`roslaunch driving_swarm_loc_sim fakelocalisation.launch botcount:=3 loc_system_name:="fake_uwb"`
 
 ## Parameters
 
