@@ -20,8 +20,9 @@
 - [core](core)
 - [base_behaviour (WIP)](base_behaviour)
 - [whycon (Camera Tracking)](camera-tracking)
+- [driving_swarm_positioning (UWB Localization)](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_positioning)
 - [driving_swarm_evolution (Evolutionary Robotics)](driving_swarm_evolution)
-- [localization (multiple packages)](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Localization-System)
+- [Localization-System (multiple packages)](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Localization-System)
 
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
