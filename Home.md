@@ -21,6 +21,7 @@
 - [base_behaviour (WIP)](base_behaviour)
 - [whycon (Camera Tracking)](camera-tracking)
 - [driving_swarm_evolution (Evolutionary Robotics)](driving_swarm_evolution)
+- [localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Localization-System)(multiple packages)
 
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
