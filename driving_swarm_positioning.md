@@ -46,3 +46,22 @@ FakeRange Parameters:
 * UpdateRate - the rate in which the fake range node publishes ranges 
 * Targets - the positions of the fake targets to which the ranges are published to 
 ## Setup
+* checkout the WTP_Localization branch of the Driving Swarm repo 
+* run `gitman update` in the main folder of the Driving Swarm repo 
+* run `catkin build` in the main folder of the Driving Swarm repo and source the setup.bash
+* connect a DWM module to your device via USB and adjust the port in _range_pub.py_ 
+* power the DWM anchor-nodes in the Swarmlab 
+
+***
+
+tracking ONLY of ids (no turtlebot names assigned):
+* ONLY attach power to the modules on the turtlebot (no rx or tx connection !!) otherwise the turtlebots might not boot properly 
+* run `roslaunch driving_swarm_positioning pos_pub.launch` (don't forget to build and source) on the laptop
+
+***
+
+tracking with turtlebots names assigned in the tf tree (complicated, troublesome and not always working):
+* start the turtlebots BEFORE connecting the UWB modules to them, otherwise the turtlebots might not boot properly
+* on each turtlebot go to `src/driving_swarm_positioning/src` then run `sudo chmod +x dwmSetup.bash` and `sudo ./dwmSetup.bash` to configure the serial port 
+* on the laptop run `roslaunch driving_swarm_positioning pos_pub.launch` (don't forget to build and source
+* on each turtlebot run `rosrun driving_swarm_positioning turtle_transform.py` (make sure the namespaces do not "collide"/"overlap") 
