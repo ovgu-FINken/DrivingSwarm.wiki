@@ -34,16 +34,9 @@ see: [driving_swarm_msgs-Package](https://github.com/ovgu-FINken/DrivingSwarm/wi
 ## Setup (for real world robots - old?)
 * Camera-based localization
   * [Camera-Localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Camera-Tracking)
-  * the calibration is done with the backside of the poster located in the swarmlab (markers already placed) needs to be placed to a specific position for calibration (TODO: describe / mark where)  
-* Map-based localization 
-  * todo
+  * the calibration is done with the backside of the poster located in the swarmlab (markers already placed)
 * DWM-based localization 
-  * clone DrivingSwarm Repo (this Repo) (on Turtlebots and Turltebook) if not already done
-  * checkout WTP_Localization Branch 
-  * run `gitman update` in the main folder of the repo 
-  * run `catkin build` in the main folder of the repo
-  * on each turtle bot go to `src/driving_swarm_positioning/src` then run `sudo chmod +x dwmSetup.bash` and `sudo ./dwmSetup.bash`
-  * make sure that the turtle bots have a dwm1000 module connected to it
+  * [DWM-Localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_positioning)
  
 ## Usage 
 * Camera-based localization 
