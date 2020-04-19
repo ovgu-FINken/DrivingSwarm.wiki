@@ -40,7 +40,8 @@ it contains :
 * positionUpdateRate - how often is a position calculated 
 * rangeTimeout - if there is no update for "rangeTimeout" seconds, it wont be used in the position calculation anymore 
 * anchors - the positions of the anchor-nodes and their IDs 
-* RangeMessageTopic - the range message topic on which the positions are calculated on <br/>
+* RangeMessageTopic - the range message topic on which the positions are calculated on 
+
 FakeRange Parameters: 
 * UpdateRate - the rate in which the fake range node publishes ranges 
 * Targets - the positions of the fake targets to which the ranges are published to 
