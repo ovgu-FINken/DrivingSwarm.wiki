@@ -29,6 +29,7 @@ Contains a map for the simulation. The size is nearly the same as in the swarm l
 
 * [fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
     * adds a tb3_\<j\> to each target\<j\> of a given loc_system (assumes the mapping is correct)
+    * is currently used to simulate the assignment of module IDs of the UWB Localization System to turtlebot IDs 
     * The target to robot mapping is passed via rosparam as dictionary:
 ```xml
 <node name="fake_turtlebot_assign" pkg="driving_swarm_loc_sim" type="fake_turtle_assign" respawn="false" output="screen">
