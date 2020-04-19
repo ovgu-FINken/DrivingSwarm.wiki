@@ -1,4 +1,4 @@
-# Documentation for the driving swarm project
+# Documentation for the driving swarm localization project
 The Project is located in the [WTP-Localisation Branch](https://github.com/ovgu-FINken/DrivingSwarm/tree/WTP-Localisation)
 
 It contains three new packages
