@@ -31,23 +31,10 @@ see: [driving_swarm_msgs-Package](https://github.com/ovgu-FINken/DrivingSwarm/wi
     /loc_system_meta_<name>: localisation_msgs/localisation_meta
 
 
-## Setup (for real world robots - old?)
+## Setup (for real world robots)
 * Camera-based localization
   * [Camera-Localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Camera-Tracking)
   * the calibration is done with the backside of the poster located in the swarmlab (markers already placed)
 * DWM-based localization 
   * [DWM-Localization](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_positioning)
  
-## Usage 
-* Camera-based localization 
-  * 
-* Map-based localization 
-* DWM-based localization 
-  * Startup all turtle bots needed (make sure a DWM module is connected)
-  * After boot up of the turtle bots, turn on Anchor nodes
-    * Power to power supply next to the door 
-    * insert blue USB-connector to brain (first computer next to the shelves)
-    * NOTE: Once the Anchor nodes are running, the modules on the turtle bots send messages via UART. If data is sent to the Raspberry Pi via UART while boot up, the raspberry pi wont boot properly --> make sure the turtle bots are boot up before turning on anchor nodes (or before connecting local modules)   
-  * connect the DWM module (the one with the UART-converter) via USB to the turtlebook
-  * run `roslaunch driving_swarm_positioning pos_pub.launch` on the turtlebook
-  * run `rosrun driving_swarm_positioning turtle_transform.py` on each turtlebot locally in its namespace  
