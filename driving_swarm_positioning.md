@@ -2,7 +2,7 @@
 This package contains the UWB Localization System. It is used to generate Positions of the turtlebots in the Swarmlab using the installed Ultra Wide Band Anchors.  
 ## Typical usage
 `roslaunch driving_swarm_positioning pos_pub.launch`
-## Common Errors 
+## Possible Errors
 ## Launch files
 ### pos_pub.launch
 This launch file starts the localization system. It therefore launches 3 main components: 
