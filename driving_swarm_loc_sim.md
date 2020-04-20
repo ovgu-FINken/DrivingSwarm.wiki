@@ -25,7 +25,7 @@ Contains a map for the simulation. The size is nearly the same as in the swarm l
 ## Nodes
 ### [fake_localisation](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_localisation)
 * a fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations
-* For an overview of all possible configuration options look at fake_localistaion.launch.
+* For an overview of all possible configuration options look at fake_localisation.launch.
 
 ### [fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
 * adds a tb3_\<j\> to each target\<j\> of a given loc_system (assumes the mapping is correct)
