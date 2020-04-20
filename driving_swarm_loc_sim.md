@@ -27,7 +27,7 @@ Contains a map for the simulation. The size is nearly the same as in the swarm l
 * a fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations
 * For an overview of all possible configuration options look at fake_localistaion.launch.
 
-###[fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
+### [fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
 * adds a tb3_\<j\> to each target\<j\> of a given loc_system (assumes the mapping is correct)
 * is currently used to simulate the assignment of module IDs of the UWB Localization System to turtlebot IDs 
 * The target to robot mapping is passed via rosparam as dictionary:
