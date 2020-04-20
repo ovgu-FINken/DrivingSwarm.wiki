@@ -4,27 +4,21 @@ A fully configurable fake localization system, that takes the data from gazebo a
 It publishes the meta data according to the given loc_system_name.
 
 ## Typical usage
-**Example**
+**Example:**
+
 `roslaunch driving_swarm_loc_sim fakelocalisation.launch botcount:=3 loc_system_name:="fake_uwb"`
 
 ## Parameters
 
-bot_count default="1"
-
-
-loc_system_offset_x default="0"
-
-loc_system_offset_y default="0"
-
-loc_system_rotation_angle default="0"
-
-
-loc_system_scale_x default="1"
-
-loc_system_scale_y default="1"
-
-
-loc_system_name default="fakelocalisationDefaultName"
+| Parameter| Description | Default |
+|----------|-------------|---------|
+| bot_count | Amount of Bots| 1 |
+| loc_system_offset_x | static offset in x direction | 0 |
+| loc_system_offset_y | static offset in y direction | 0 |
+| loc_system_rotation_angle | static rotation angle | 0 |
+| loc_system_scale_x | static scale factor in x direction | 1 |
+| loc_system_scale_y | static scale factor in y direction | 1 |
+| loc_system_name | name of the localization system | "fakelocalisationDefaultName" | 
 
 
 target_multiplicative_noise_translation_sigma default="0"
