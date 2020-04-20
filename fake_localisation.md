@@ -19,18 +19,10 @@ It publishes the meta data according to the given loc_system_name.
 | loc_system_scale_x | static scale factor in x direction | 1 |
 | loc_system_scale_y | static scale factor in y direction | 1 |
 | loc_system_name | name of the localization system | "fakelocalisationDefaultName" | 
-
-
-target_multiplicative_noise_translation_sigma default="0"
-
-target_additive_noise_translation_sigma default="0"
-
-
-target_multiplicative_noise_rotation_sigma default="0"
-
-target_additive_noise_rotation_sigma default="0"
-
-
+| target_multiplicative_noise_translation_sigma | sigma of the normal distributed multiplicative translation noise | 0 |
+| target_additive_noise_translation_sigma | sigma of the normal distributed additive translation noise | 0 | 
+| target_multiplicative_noise_rotation_sigma | sigma of the normal distributed multiplicative rotation noise | 1 |
+target_additive_noise_rotation_sigma sigma of the normal distributed additive rotation noise | 0 |
 target_scale_x default="1"
 
 target_scale_y default="1"
