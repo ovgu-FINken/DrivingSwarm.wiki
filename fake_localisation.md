@@ -9,6 +9,9 @@ It publishes the meta data according to the given loc_system_name.
 `roslaunch driving_swarm_loc_sim fakelocalisation.launch botcount:=3 loc_system_name:="fake_uwb"`
 
 ## Parameters
+**Example:**
+
+fakelocalisation.launch
 
 | Parameter| Description | Default |
 |----------|-------------|---------|
@@ -21,18 +24,8 @@ It publishes the meta data according to the given loc_system_name.
 | loc_system_name | name of the localization system | "fakelocalisationDefaultName" | 
 | target_multiplicative_noise_translation_sigma | sigma of the normal distributed multiplicative translation noise | 0 |
 | target_additive_noise_translation_sigma | sigma of the normal distributed additive translation noise | 0 | 
-| target_multiplicative_noise_rotation_sigma | sigma of the normal distributed multiplicative rotation noise | 1 |
-target_additive_noise_rotation_sigma sigma of the normal distributed additive rotation noise | 0 |
-target_scale_x default="1"
-
-target_scale_y default="1"
-
-
-update_rate default="100.0"
-
-
-meta_has_orientation default="false"
-
-meta_correct_mapping default="false"
-
-meta_accuracy default="1"
+| target_multiplicative_noise_rotation_sigma | sigma of the normal distributed multiplicative rotation noise | 1 | target_additive_noise_rotation_sigma sigma of the normal distributed additive rotation noise | 0 |
+| update_rate | how often the position is updated | 100.0 |
+| meta_has_orientation | sets the information in the metadata msg | false |
+| meta_correct_mapping | sets the information in the metadata msg and controls if the target id corresponses with the correct turtlebot-id or is random | false |
+| meta_accuracy | sets the information in the metadata msg | 1 | 
