@@ -23,14 +23,14 @@ This is the main launch file of this package. All other launch files are for int
 Contains a map for the simulation. The size is nearly the same as in the swarm lab.
 
 ## Nodes
-* [fake_localisation](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_localisation)
-    * a fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations
-    * For an overview of all possible configuration options look at fake_localistaion.launch.
+### [fake_localisation](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_localisation)
+* a fully configurable fake localization system that takes the data from gazebo an can add noise and fixed transformations
+* For an overview of all possible configuration options look at fake_localistaion.launch.
 
-* [fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
-    * adds a tb3_\<j\> to each target\<j\> of a given loc_system (assumes the mapping is correct)
-    * is currently used to simulate the assignment of module IDs of the UWB Localization System to turtlebot IDs 
-    * The target to robot mapping is passed via rosparam as dictionary:
+###[fake_turtle_assign](https://github.com/ovgu-FINken/DrivingSwarm/wiki/fake_turtle_assign)
+* adds a tb3_\<j\> to each target\<j\> of a given loc_system (assumes the mapping is correct)
+* is currently used to simulate the assignment of module IDs of the UWB Localization System to turtlebot IDs 
+* The target to robot mapping is passed via rosparam as dictionary:
 ```xml
 <node name="fake_turtlebot_assign" pkg="driving_swarm_loc_sim" type="fake_turtle_assign" respawn="false" output="screen">
   <param name="bot_count" type="int" value="$(arg bot_count)"/>
