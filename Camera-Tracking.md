@@ -2,7 +2,7 @@
 This explains our internal whycon setup for tracking the Turtlebots. A whycon-marker (which is a black ring on white ground) is placed on the laser-scanner of the robot. A stationary camera is configured to find the positions of these markers.
 
 ## Setup
-1. Checkout `whycon`-branch of [DrivingSwarm](https://github.com/ovgu-FINken/DrivingSwarm) Repository
+1. Checkout `WTP-Localisation`-branch of [DrivingSwarm](https://github.com/ovgu-FINken/DrivingSwarm) Repository
 2. Use `gitman install` to download dependencies, `gitman` can be installed as a python package
 3. Build the catkin workspace (`catkin build`, from the python package `catkin_tools`)
 4. `source devel/setup.bash`
@@ -52,7 +52,7 @@ Known Issue: The tracking becomes painfully slow when not all markers are found.
 ## You just want to copy commands?
 ```bash
 pip3 install gitman catkin_tools
-git clone git@github.com:ovgu-FINken/DrivingSwarm.git -b whycon
+git clone git@github.com:ovgu-FINken/DrivingSwarm.git -b WTP-Localisation
 cd DrivingSwarm
 gitman install
 source /opt/ros/melodic/setup.bash
