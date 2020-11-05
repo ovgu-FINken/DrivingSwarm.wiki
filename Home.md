@@ -4,7 +4,6 @@
 ## Introduction
 - [Starting with DrivingSwarm](drivingswarm-start)
 - [Conventions](conventions)
-- [BehaviourAPI](behaviourapi)
 
 ## General Setup
 - [Turtlebook-Setup](turtlebook-setup)
@@ -23,6 +22,9 @@
 - [driving_swarm_positioning (UWB Localization)](https://github.com/ovgu-FINken/DrivingSwarm/wiki/driving_swarm_positioning)
 - [driving_swarm_evolution (Evolutionary Robotics)](driving_swarm_evolution)
 - [Localization-System (multiple packages)](https://github.com/ovgu-FINken/DrivingSwarm/wiki/Localization-System)
+
+### Unmaintained
+- [BehaviourAPI](behaviourapi)
 
 ## Tools
 - [teleop for Multimaster](core#teleop_mm)
