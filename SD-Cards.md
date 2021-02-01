@@ -3,7 +3,7 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 | Owner | Number |
 |-------|--------|
 |       | 1      |
-|       | 2      |
+|Driving Swarm Joel| 2      |
 |       | 3      |
 | GPS tracking Jonathan | 4      |
 | Basti  | 5      |
