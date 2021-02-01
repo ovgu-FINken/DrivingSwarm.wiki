@@ -8,13 +8,13 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 | GPS tracking Jonathan | 4      |
 | Basti  | 5      |
 |       | 6      |
-|       | 7      |
-|       | 8      |
-|       | 9      |
+|Driving Swarm Joel| 7      |
+|Driving Swarm Joel| 8      |
+|Driving Swarm Joel| 9      |
 | Basti | 10     |
 | Alex | 11 |
 |      | 12 |
 |Camera Whycon|13|
-|       |14|
+|Driving Swarm Markus|14|
 | Jevois Jonathan        | 15 |
-|        |16|
+|Driving Swarm Nele|16|
