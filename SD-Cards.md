@@ -15,6 +15,6 @@ Please enter your team (leader's) name here for managing which SD-cards are in u
 | Alex | 11 |
 |      | 12 |
 |Camera Whycon|13|
-| Jevois Jonathan       |14|
-|        | 15 |
+|       |14|
+| Jevois Jonathan        | 15 |
 |        |16|
